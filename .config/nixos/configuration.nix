@@ -84,6 +84,15 @@
 
   environment = {
     systemPackages = with pkgs; [
+      yadm
+      colmena
+      nixos-anywhere
+      gopls
+      nil
+      devbox
+      opencode
+      fastfetch
+      helix
       ghostty
       nautilus
       gnome-system-monitor
