@@ -1,0 +1,5 @@
+theme = Catppuccin Latte
+command = fish
+font-feature = -calt, -liga, -dlig
+shell-integration-features = ssh-env,ssh-terminfo
+

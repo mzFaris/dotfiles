@@ -1,0 +1,5 @@
+theme = "catppuccin_latte"
+
+[editor]
+cursor-shape.insert = "bar"
+line-number = "relative"
