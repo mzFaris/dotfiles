@@ -84,6 +84,7 @@
 
   environment = {
     systemPackages = with pkgs; [
+      tinymist
       yadm
       colmena
       nixos-anywhere
@@ -96,8 +97,6 @@
       ghostty
       nautilus
       gnome-system-monitor
-      planify
-      gnome-solanum
       spotify
     ];
 
